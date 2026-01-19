@@ -1,0 +1,195 @@
+/* --- FUNDAL ȘI TIPOGRAFIE --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- SECȚIUNEA HERO --- */
+.hero-section {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #1a1a1a 0%, #333 100%);
+    color: white;
+    border-bottom: 5px solid #ffca28;
+    margin-bottom: 40px;
+}
+
+.hero-section h1 {
+    font-size: 2.8em;
+    margin: 10px 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero-section .highlight {
+    font-size: 1.2em;
+    color: #ffca28;
+    font-weight: 300;
+}
+
+/* --- REZUMAT PROMOVARE & CARDURI --- */
+.main-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px 60px 20px;
+}
+
+.info-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+    transition: transform 0.3s ease;
+}
+
+.info-card h3 {
+    margin-top: 0;
+    color: #1a1a1a;
+    border-bottom: 2px solid #ffca28;
+    padding-bottom: 10px;
+    display: inline-block;
+}
+
+.rezumat-promovare {
+    border-left: 8px solid #ffca28;
+    background-color: #fffdf0;
+}
+
+.rezumat-promovare p {
+    font-size: 1.1em;
+    font-style: italic;
+    color: #444;
+}
+
+/* --- GRID CONȚINUT --- */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* --- SECȚIUNE STATISTICI --- */
+.stats-section {
+    margin: 50px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 1.8em;
+    color: #1a1a1a;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #ffca28;
+    margin: 10px auto;
+}
+
+/* --- DESIGN TABELE --- */
+.table-container {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-bottom: 40px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background-color: #1a1a1a;
+    color: #ffca28;
+    padding: 18px;
+    text-align: left;
+    font-size: 0.9em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+table td {
+    padding: 15px 18px;
+    border-bottom: 1px solid #eee;
+}
+
+table tr:last-child td {
+    border-bottom: none;
+}
+
+table tr:hover {
+    background-color: #fff9e6;
+}
+
+/* --- BADGE-URI ȘI ETICHETE --- */
+.rating-tag {
+    background: #1a1a1a;
+    color: #ffca28;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9em;
+    display: inline-block;
+}
+
+.uni-badge {
+    background: #e3f2fd;
+    color: #0d47a1;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.85em;
+}
+
+/* --- BUTON CTA --- */
+.cta-button {
+    background-color: #1a1a1a;
+    color: #ffca28;
+    border: 2px solid #1a1a1a;
+    padding: 15px 40px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #ffca28;
+    color: #1a1a1a;
+    transform: scale(1.05);
+}
+
+/* --- NAVBAR ADJUSTMENTS (Dacă nu sunt în style.css) --- */
+.user-greeting {
+    color: #4caf50;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.new-account-link {
+    color: #ffca28;
+    text-decoration: none;
+    font-size: 0.9em;
+    margin-left: 10px;
+}
+
+.btn-logout {
+    background: #d32f2f;
+    color: white;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}

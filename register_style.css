@@ -1,0 +1,101 @@
+/* --- Reset și Fonturi --- */
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    margin: 0; 
+    background-color: #f0f2f5; 
+}
+
+/* --- Containerul Principal --- */
+.register-box { 
+    background-color: white; 
+    padding: 30px; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+    width: 350px; 
+    text-align: center;
+}
+
+h2 {
+    color: #1877f2; 
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+/* --- Grupuri de Formular --- */
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.register-box label { 
+    display: block; 
+    font-weight: bold; 
+    margin-bottom: 5px;
+    color: #444;
+    font-size: 0.9em;
+}
+
+.register-box input[type="text"], 
+.register-box input[type="password"] { 
+    width: 100%; 
+    padding: 12px; 
+    border: 1px solid #ddd; 
+    border-radius: 6px; 
+    box-sizing: border-box; 
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.register-box input:focus {
+    border-color: #1877f2; 
+    outline: none;
+}
+
+/* --- Buton --- */
+.register-box button { 
+    width: 100%; 
+    padding: 12px; 
+    background-color: #42b72a; 
+    color: white; 
+    border: none; 
+    border-radius: 6px; 
+    cursor: pointer; 
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+}
+
+.register-box button:hover {
+    background-color: #36a420;
+}
+
+/* --- Mesaje de Eroare/Succes --- */
+.message { 
+    padding: 10px; 
+    margin-bottom: 15px; 
+    border-radius: 4px; 
+    text-align: left;
+    font-size: 0.85em;
+}
+.success { background-color: #e6ffed; color: #0a4f00; border: 1px solid #81c784; }
+.error { background-color: #ffeaea; color: #b71c1c; border: 1px solid #e57373; }
+
+/* --- Link Înapoi --- */
+.back-link { 
+    display: block; 
+    text-align: center; 
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+.back-link a {
+    color: #1877f2;
+    text-decoration: none;
+}
+.back-link a:hover {
+    text-decoration: underline;
+}

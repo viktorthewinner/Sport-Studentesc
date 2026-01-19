@@ -1,0 +1,172 @@
+/* --- STIL GENERAL --- */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0; padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* --- NAV BAR --- */
+nav {
+    background-color: #1a1a1a;
+    color: white;
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    align-items: center;
+}
+
+.nav-logo img { height: 45px; border-radius: 5px; }
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    margin: 0; padding: 0;
+}
+
+.nav-menu a {
+    color: #eee;
+    text-decoration: none;
+    padding: 25px 20px;
+    font-weight: 500;
+}
+
+.nav-menu a:hover { color: #ffca28; background: #333; }
+
+.dropdown { position: relative; }
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: #333;
+    min-width: 160px;
+    top: 100%;
+    z-index: 1000;
+}
+.dropdown:hover .dropdown-content { display: block; }
+.dropdown-content a { padding: 12px 20px; border-bottom: 1px solid #444; }
+
+.btn-login-header { background:#ffca28; border:none; padding:8px 15px; border-radius:4px; font-weight:bold; cursor:pointer; }
+.btn-logout-header { background:#d32f2f; color:white; border:none; padding:8px 15px; border-radius:4px; cursor:pointer; }
+
+/* --- FILTRE --- */
+.search-container {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.search-container select, .search-container input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.search-container button[type="submit"] {
+    background: #ffca28;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* --- GRID & CARDS --- */
+.main-content { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+
+.teams-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+}
+
+.team-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border-top: 6px solid #ffca28;
+    text-align: center;
+    position: relative; /* Referință pentru lista absolută */
+}
+
+.team-icon { font-size: 3em; margin-bottom: 10px; }
+
+.stats-row {
+    display: flex;
+    justify-content: space-around;
+    margin: 15px 0;
+    padding: 10px 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.stat-value { font-weight: bold; font-size: 1.2em; display: block; }
+.stat-label { font-size: 0.8em; color: #888; text-transform: uppercase; }
+
+/* --- BUTON LOT & LISTA SUPRAPUSĂ --- */
+.btn-lot {
+    background-color: #1a1a1a;
+    color: #ffca28;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 10px;
+    position: relative;
+    z-index: 10;
+}
+
+.players-list {
+    display: none;
+    position: absolute;
+    top: 100%; /* Începe exact unde se termină cardul */
+    left: 0;
+    right: 0;
+    background-color: white;
+    z-index: 100; /* Deasupra cardurilor de dedesubt */
+    padding: 15px;
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    border: 1px solid #eee;
+    border-top: none;
+}
+
+.players-scroll {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.player-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 0.85em;
+    text-align: left;
+}
+
+.vechime-tag {
+    background: #e1f5fe;
+    color: #0288d1;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: bold;
+}

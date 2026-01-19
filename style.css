@@ -1,0 +1,318 @@
+/* --- VARIABLE ȘI FUNDAMENTE --- */
+:root {
+    --ss-yellow: #ffca28;
+    --ss-black: #1a1a1a;
+    --ss-gray: #f8f9fa;
+    --ss-text: #333;
+    --ss-white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--ss-gray);
+    color: var(--ss-text);
+    line-height: 1.6;
+}
+
+/* --- NAVIGARE --- */
+nav {
+    background-color: var(--ss-black);
+    color: white;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo-img {
+    height: 45px;
+    transition: transform 0.3s;
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li {
+    margin: 0 15px;
+    position: relative;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: var(--ss-yellow);
+}
+
+/* Dropdown Meniu */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #222;
+    min-width: 160px;
+    top: 100%;
+    border-radius: 4px;
+    padding: 10px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    padding: 10px 20px;
+    display: block;
+    font-size: 0.9rem;
+    border-bottom: 1px solid #333;
+}
+
+.dropdown-content a:last-child {
+    border-bottom: none;
+}
+
+/* --- HERO SECTION --- */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('favicon.ico');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    color: var(--ss-yellow);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+/* --- CONȚINUT PRINCIPAL --- */
+.main-content {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* Box-ul de Misiune */
+.welcome-box {
+    background: var(--ss-white);
+    padding: 45px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border-left: 8px solid var(--ss-yellow);
+    margin-bottom: 60px;
+}
+
+.welcome-box h2 {
+    margin-top: 0;
+    font-size: 2rem;
+    color: var(--ss-black);
+    margin-bottom: 20px;
+}
+
+.welcome-box p {
+    font-size: 1.1rem;
+    color: #555;
+    text-align: justify;
+}
+
+/* --- SECȚIUNE ECHIPE DE ELITĂ (Subcerere complexă) --- */
+.top-performers-section {
+    background: var(--ss-white);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    margin-bottom: 40px;
+}
+
+.stats-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.stats-header h2 {
+    font-size: 2.2rem;
+    margin: 0;
+    color: var(--ss-black);
+}
+
+.stats-header p {
+    color: #777;
+    font-style: italic;
+}
+
+.performers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.performer-mini-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.performer-mini-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(255, 202, 40, 0.2);
+    border-color: var(--ss-yellow);
+}
+
+.performer-mini-card h4 {
+    margin: 10px 0 8px 0;
+    font-size: 1.25rem;
+    color: var(--ss-black);
+}
+
+.performer-mini-card p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #666;
+}
+
+.performer-mini-card strong {
+    color: var(--ss-black);
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: var(--ss-yellow);
+    color: var(--ss-black);
+    font-size: 0.75rem;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+}
+
+/* --- LOGIN NAVBAR & GREETING --- */
+.login-navbar {
+    display: flex;
+    align-items: center;
+}
+
+.login-navbar input {
+    padding: 8px 12px;
+    border-radius: 5px;
+    border: 1px solid #444;
+    background: #333;
+    color: white;
+    margin-left: 8px;
+    width: 120px;
+    font-size: 0.85rem;
+}
+
+.login-navbar button {
+    background: var(--ss-yellow);
+    border: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: background 0.3s;
+}
+
+.login-navbar button:hover {
+    background: #ffb300;
+}
+
+.user-greeting {
+    color: var(--ss-yellow);
+    font-weight: bold;
+    margin-right: 15px;
+    font-size: 0.9rem;
+}
+
+.btn-logout {
+    background: #ff5252 !important;
+    color: white !important;
+}
+
+.new-account-link {
+    color: #bbb;
+    font-size: 0.8rem;
+    margin-left: 10px;
+    text-decoration: underline;
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 50px 20px;
+    background: var(--ss-black);
+    color: #777;
+    margin-top: 80px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* --- RESPONSIVITATE --- */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        padding: 15px;
+    }
+    
+    .nav-menu {
+        margin: 15px 0;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+    
+    .login-navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .login-navbar input {
+        margin-bottom: 5px;
+    }
+}
